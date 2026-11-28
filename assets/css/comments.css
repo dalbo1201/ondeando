@@ -328,3 +328,14 @@
     display: none;             /* sem linha vertical, já que não há recuo */
   }
 }
+
+
+/* Ajustes para telas menores */
+@media only screen and (max-width: 40rem) {
+
+.comment-body img {
+ width: 45%;
+ height: auto;
+ object-fit: cover; /* Mantém as fotos alinhadas mesmo se tiverem alturas levemente diferentes */
+}
+}
