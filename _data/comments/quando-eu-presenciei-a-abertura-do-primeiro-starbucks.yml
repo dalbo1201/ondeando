@@ -1,0 +1,18 @@
+- id: 1
+  parent_id: 0
+  date: "2026-12-03T17:56:59.487Z"
+  name: "eliel"
+  email: "elielguilhen@gmail.com"
+  url: "https://cosmoliko.com/"
+  message: |  
+    fui vizinho de um starbucks por anos, só entrava lá se alguém de casa me pedia e me dava dinheiro pra comprar alguma coisa, se não, eu tava cagando e andando e poderia ter passado todos os anos sem haha
+
+- id: 2
+  parent_id: 1
+  date: "2026-12-03"
+  name: "dalbo1201"
+  email: ""
+  url: ""
+  message: |  
+    Mas eu senti o **ódeo** escorrendo pela tela ao ler seu comentário. 😏
+    Eu até poderia degustar as bebidas geladas deles, os _fraputinos_, mas o café deles é realmente uma bosta.
