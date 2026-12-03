@@ -8,7 +8,7 @@ tags:
  - tbt
 published: false
 ---
-Durante o BEDA a gente lê muita coisa e tive a alegria de estar de <i>descanso remunerado</i><a href="#1"><sup id="1-1">1</sup></a> durante a primeira semana e pude ler com calma tantos textos que apareceram na **Biblioteca Eterna de Sgolbertne**. Muitas leituras nos transportam para lembranças quase que imediatamente.
+Durante o [BEDA](https://pedro.dalbo.me/beda-2026) a gente lê muita coisa e tive a alegria de estar de <i>descanso remunerado</i><a href="#1"><sup id="1-1">1</sup></a> durante a primeira semana e pude ler com calma tantos textos que apareceram na **Biblioteca Eterna de Sgolbertne**. Muitas leituras nos transportam para lembranças quase que imediatamente.
 
 > O poder da literatura de desfazer, por alguns instantes, a fronteira entre a vida imaginada e a real. A mulher permanece sentada no mundo, mas alguma frase a transportou para outro lugar.  <br/>
 
