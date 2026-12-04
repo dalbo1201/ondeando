@@ -2,7 +2,7 @@
 layout: post
 type: notas
 title: "Sobre acreditar em ET"
-date: 2026-10-04 12:00:00
+date: 2026-12-05 12:00:00
 tags:
  - séries e TV
 ---
