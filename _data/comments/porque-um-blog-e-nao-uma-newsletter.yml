@@ -1,8 +1,8 @@
 - id: 1
-parent_id: 0
-date: "2026-12-04T10:57:23.155Z"
-name: "Vinicius Oliveira"
-email: "contato@viniciuscodes.com.br"
-url: "https://viniciuscodes.com.br/"
-message: | 
-concordo super com vocês. mas vejo que, se não existir uma integração entre e-mail e blogs, talvez o público dificilmente volte, sabe? principalmente pelo volume de links e informação que temos hoje em dia. acredito que o e-mail se tornou um dos últimos "feeds" organizados e cronológico. mas, eu acho que os blogs não deveriam enviar o conteúdo integral por e-mail mesmo, mas talvez apenas um aviso "olha, tem post novo, hein?", pois talvez nem todos saibam usar um agregador de rss
+  parent_id: 0
+  date: "2026-12-04T10:57:23.155Z"
+  name: "Vinicius Oliveira"
+  email: "contato@viniciuscodes.com.br"
+  url: "https://viniciuscodes.com.br/"
+  message: | 
+    concordo super com vocês. mas vejo que, se não existir uma integração entre e-mail e blogs, talvez o público dificilmente volte, sabe? principalmente pelo volume de links e informação que temos hoje em dia. acredito que o e-mail se tornou um dos últimos "feeds" organizados e cronológico. mas, eu acho que os blogs não deveriam enviar o conteúdo integral por e-mail mesmo, mas talvez apenas um aviso "olha, tem post novo, hein?", pois talvez nem todos saibam usar um agregador de rss

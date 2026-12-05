@@ -1,11 +1,13 @@
 /* --- RESET E VARIÁVEIS --- */
-*, *::before, *::after { box-sizing: border-box; }
+*,
+*::before,
+*::after { box-sizing: border-box; }
 
 :root {
  --color-background: #F5F5F5;
  --color-text: #252525;
  --color-link: #75015c;
- --color-hover: #9E4D8D;
+ --color-hover: #75015c;
  --color-quote: #BA80AE;
  --color-code-background: #7E6779;
  --color-data: #000000;
@@ -22,6 +24,11 @@
  --font-citacao: 'Artifika', serif; 
  --font-aspas: 'Fraunces', 'Georgia', serif; /* Fonte das aspas em citações */
  --font-code: monospace; /* Fonte do código */
+}
+
+::selection {
+  background: var(--color-link);
+  color: var(--color-background);
 }
 
 @media (prefers-color-scheme: dark) {
