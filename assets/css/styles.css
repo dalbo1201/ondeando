@@ -10,7 +10,10 @@
  --color-hover: #75015c;
  --color-quote: #BA80AE;
  --color-code-background: #7E6779;
- --color-data: #000000;
+ --color-code-text: #F5F5F5;
+ --color-data: #252525;
+ --color-selection: #75015c;
+ --color-selection-text: #F5F5F5;
  --text-transparency: 0.7;
  --font-geral: 'Lexend', sans-serif; /* Fontes do texto em geral */
  --font-h1:      'Montserrat', sans-serif; /* Fonte do Título do site */
@@ -27,8 +30,8 @@
 }
 
 ::selection {
-  background: var(--color-link);
-  color: var(--color-background);
+  background: var(--color-selection);
+  color: var(--color-selection-text);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -366,7 +369,7 @@ code {
  font-size: clamp(0.95rem, 1vw, 1.0rem);
  line-height: 1.4rem; /* ou 1.0 ou até 0.95, ajuste como preferir */
  background-color: var(--color-code-background);
- color: var(--color-background);
+ color: var(--color-code-text);
  border-radius: 4px;
  padding: 0 5px; /* vertical 0 / horizontal 3px */
 }
@@ -377,7 +380,7 @@ code {
  font-size: clamp(1rem, 1.5vw, 1.06rem); /* 16–17px */
  background-color: var(--color-link);
  opacity: 1; 
- color: var(--color-background);
+ color: var(--color-code-text);
  border-radius: 4px;
  margin-bottom: 0.8rem;
  padding: 3px 5px;
@@ -386,7 +389,7 @@ code {
 .tag-reg {
  display: inline-block;
  background-color: var(--color-quote);
- color: var(--color-background);
+ color: var(--color-code-text);
  font-size: clamp(0.80rem, 1.5vw, 1rem); /* 12px */
  line-height: 1.4rem; /* ou 1.0 ou até 0.95, ajuste como preferir */
  font-family: var(--font-code);
@@ -1150,7 +1153,7 @@ address {
  
 pre {
  background-color: var(--color-code-background);
- color: var(--color-background);
+ color: var(--color-code-text);
  padding: 12px 16px;
  border-radius: 7px;
  width: 100%;
@@ -1165,7 +1168,7 @@ pre code {
  font-size: 1rem;
  line-height: 1.5;
  opacity: 1;
- color: var(--color-background); 
+ color: var(--color-code-text); 
 }
 /* FINAL DO Container PARA de bloco de código DO dicas-do-blog*/
 

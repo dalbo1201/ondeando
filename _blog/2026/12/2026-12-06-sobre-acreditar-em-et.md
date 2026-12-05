@@ -2,9 +2,10 @@
 layout: post
 type: notas
 title: "Sobre acreditar em ET"
-date: 2026-12-05 12:00:00
+date: 2026-12-06 12:00:00
 tags:
  - séries e TV
+published: false
 ---
 Já comentei que estamos [assistindo Arquivo X por aqui](/blog/quero-acreditar-pero-no-mucho).  
 
