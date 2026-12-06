@@ -12,6 +12,6 @@ Aqui tem um pouco o que eu tenho feito nos últimos dias ou meses. Nada que abal
 
 Caso tenha encontrado este espaço procurando minhas informações profissionais, acredito que [aqui seja o lugar certo](/profissional "quem é o trabalhador").  
 
-Fique a vontade para [me mandar um email](mailto:pedro@dalbo.me?subject=Contato pelo site "Onde falar comigo").  
+Fique à vontade para [me mandar um email](mailto:pedro@dalbo.me?subject=Contato pelo site "Onde falar comigo").  
 
 Vale de curiosidade, eu também costumo escrever sobre os livros que li no blog [Histórias para Ler](https://historiasparaler.blog.br "Onde comento livros").
