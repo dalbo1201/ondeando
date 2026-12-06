@@ -13,7 +13,7 @@ Imagine que você tem aquele amigo que não o vê há muito tempo, aqui você co
 Bom, é isso o que vai encontrar por aqui.  
 <hr> 
 <aside class="atualizacao">
-    atualizado em 23 de novembro de 2026.
+    atualizado em 06 de dezembro de 2026.
 </aside>
 <h4 id="pessoal">Pessoal</h4>
 Estamos numa batalha para deixar nossos gatos vivendo em alguma harmonia, temos uma evolução, mas ainda pequenas batalhas a vencer.  
@@ -44,13 +44,13 @@ Estou _praticando_ espanhol no Duolingo, por ~~insistência~~ apoio de S. Tem si
 
 <h5 id="filmes">Filmes que vi <a href="/filmes/diario" class="linkdata" title="lista dos filmes"><i class="fa-solid fa-film"></i></a>:</h5>
 <ul>
-    <li>sem filmes no período.</li>
+    <li>Homem-Aranha: Um Novo Dia&nbsp;| Destin Daniel Cretton (2026)&nbsp;| HBO&nbsp;Max.</li>
 </ul>
 
 <h5 id="series">Séries que estou vendo <a href="https://bingeboxd.com/users/dalbo1201" class="linkdata" title="meu perfil no bingeboxd"><i class="fa-solid fa-tv"></i></a>:</h5>
 <ul>
     <li>Yellowjackets&nbsp;| Paramount+&nbsp;| temporada&nbsp;4;</li>
-    <li>O Senhor dos Anéis: Os Anéis do Poder&nbsp;| Prime&nbsp;Video&nbsp;| temporada&nbsp;3;</li>
+    <li>Blade Runner 2099| Prime&nbsp;Video&nbsp;| temporada&nbsp;1;</li>
     <li><a href="/assistindo/veronica-mars-comentarios">Veronica Mars</a>&nbsp;| Locadora&nbsp;| temporada&nbsp;1;↺</li>
     <li>House of The Dragon&nbsp;| HBO&nbsp;Max&nbsp;| temporada&nbsp;3;</li>
     <li>A Treta&nbsp;| Netflix&nbsp;| temporada&nbsp;1;</li>

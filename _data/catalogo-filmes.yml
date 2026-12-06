@@ -1,3 +1,26 @@
+- filme: "Spider-Man: Brand New Day"
+  lancamento: '2026'
+  titulo_br: "Homem-Aranha: Um Novo Dia"
+  diretor: Destin Daniel Cretton
+  imdb_url: https://www.imdb.com/pt/title/tt22084616/
+  vezes_assistido: 1
+  revisto: false
+  datas_assistidas:
+   - '2026-11-29'
+  nota: 3.5
+  curtido: false
+  tags:
+   - hbo max
+   - marvel
+   - quadrinho
+  tem_review: true
+  qtd_reviews: 1
+  review: |
+    Primeiro homiranha que parece um filme DO homiranha, nessa leva do MCU. 
+    E eu queria ter visto o Professor X falando com a Jean, mesmo que só por telepatía.
+  poster_url: https://image.tmdb.org/t/p/original/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg
+  url: https://letterboxd.com/film/spider-man-brand-new-day/
+
 - filme: 10 Cloverfield Lane
   lancamento: '2016'
   titulo_br: Rua Cloverfield, 10
@@ -19074,6 +19097,7 @@
   tags:
   - dc
   - hbo max
+  - quadrinho
   tem_review: false
   qtd_reviews: 0
   review: null
