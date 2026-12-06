@@ -1,4 +1,19 @@
 - ano: "2026"
+  data_id: "2026-12-06"
+  data_texto: "06 de dezembro"
+  entradas:
+    - tags: ["css"]
+      texto: |
+        Fiz uma leve alteração de cores aqui no site. As cores de fundo e do texto permanecem, ainda não aceitei que quero ir para o branco e preto total.  
+        O que mudou foi:  
+        - as cores dos links e hover;
+        - criei uma cor de fundo para quando os textos são selecionados; 
+        - as cores para os códigos de programação e os quadros de aviso acompanham a cor das seleções.
+    - tags: ["css"]
+      texto: |
+        Desativei o modo escuro, me dá muito trabalho manter um padrão de cores para os dois modos quando eu quero mudar alguma coisa.  
+
+- ano: "2026"
   data_id: "2026-11-08"
   data_texto: "08 de novembro"
   entradas:

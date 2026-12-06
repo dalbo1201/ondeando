@@ -6,14 +6,14 @@
 :root {
  --color-background: #F5F5F5;
  --color-text: #252525;
- --color-link: #75015c;
- --color-hover: #75015c;
- --color-quote: #BA80AE;
- --color-code-background: #7E6779;
- --color-code-text: #F5F5F5;
+ --color-link: #651366;
+ --color-hover: #A71A5B;
+ --color-quote: #A71A5B;
+ --color-code-background: #F0c505;
+ --color-code-text: #252525;
  --color-data: #252525;
- --color-selection: #75015c;
- --color-selection-text: #F5F5F5;
+ --color-selection: #252525;
+ --color-selection-text: #F0c505;
  --text-transparency: 0.7;
  --font-geral: 'Lexend', sans-serif; /* Fontes do texto em geral */
  --font-h1:      'Montserrat', sans-serif; /* Fonte do Título do site */
@@ -25,25 +25,13 @@
  --font-h6:      'Lexend', sans-serif; /* texto com cara de título em negrito e uma aparencia mais apagada, como as informações dos blogs no blogrol */
  --font-nav:     'Montserrat', sans-serif; /* Fonte dos links nav */
  --font-citacao: 'Artifika', serif; 
- --font-aspas: 'Fraunces', 'Georgia', serif; /* Fonte das aspas em citações */
- --font-code: monospace; /* Fonte do código */
+ --font-aspas:   'Fraunces', 'Georgia', serif; /* Fonte das aspas em citações */
+ --font-code:    monospace; /* Fonte do código */
 }
 
 ::selection {
   background: var(--color-selection);
   color: var(--color-selection-text);
-}
-
-@media (prefers-color-scheme: dark) {
- :root {
-  --color-background: #252525;
-  --color-text: #F5F5F5;
-  --color-link: #F1C6E8;
-  --color-hover: #F5D7EF;
-  --color-quote: #F8E3F4;
-  --color-code-background: #FBEEF8;
-  --color-data: #ffffff;
- }
 }
 
 html {
@@ -380,7 +368,7 @@ code {
  font-size: clamp(1rem, 1.5vw, 1.06rem); /* 16–17px */
  background-color: var(--color-link);
  opacity: 1; 
- color: var(--color-code-text);
+ color: var(--color-background);
  border-radius: 4px;
  margin-bottom: 0.8rem;
  padding: 3px 5px;
@@ -389,7 +377,7 @@ code {
 .tag-reg {
  display: inline-block;
  background-color: var(--color-quote);
- color: var(--color-code-text);
+ color: var(--color-background);
  font-size: clamp(0.80rem, 1.5vw, 1rem); /* 12px */
  line-height: 1.4rem; /* ou 1.0 ou até 0.95, ajuste como preferir */
  font-family: var(--font-code);
@@ -415,7 +403,8 @@ code {
 .aviso-caixa, .blog-colet {
  display: flex;
  flex-direction: row;
- border: 3px solid var(--color-code-background); 
+ background-color: var(--color-code-background);
+ border: 3px solid var(--color-code-text); 
  border-radius: 0.5rem;
  color: var(--color-text);
  font-size: clamp(0.88rem, 0.9vw, 0.94rem); /* 14–15px */
@@ -435,7 +424,7 @@ code {
  font-family: "Font Awesome 7 Free"; /* Fonte */
  font-weight: 900;
  font-size: 1.5rem; /* 14–15px */
- color: var(--color-code-background);
+ color: var(--color-code-text);
 }
 
 .blog-colet::before {
@@ -443,7 +432,7 @@ code {
  font-family: "Font Awesome 7 Free"; /* Fonte */
  font-weight: 900;
  font-size: 1.3rem; /* 14–15px */
- color: var(--color-code-background);
+ color: var(--color-code-text);
  display: inline-block;
  text-rendering: auto;
  -webkit-font-smoothing: antialiased;
@@ -1039,7 +1028,7 @@ table.tabela-posts td {
   bottom: 0;
   left: 0.35rem;
   width: 1px;
-  background: var(--color-code-background);
+  background: var(--color-quote);
 }
 
 .timeline > ul > li {
@@ -1057,7 +1046,7 @@ table.tabela-posts td {
   width: 0.7rem;
   height: 0.7rem;
   background: var(--color-background);
-  border: 1px solid var(--color-code-background);
+  border: 1px solid var(--color-quote);
   border-radius: 999px;
   z-index: 2; /* Garante que fique acima da linha */
 }
@@ -1078,10 +1067,10 @@ table.tabela-posts td {
 
 /* Estilo do círculo com efeito de anel para a troca de ano (h4) */
 .timeline > ul > li:has(h4)::before {
-  background: var(--color-code-background); /* Preenche o centro */
-  border-color: var(--color-code-background);
+  background: var(--color-quote); /* Preenche o centro */
+  border-color: var(--color-quote);
   /* O efeito de borda dupla: uma camada da cor do fundo e outra da cor do link */
-  box-shadow: 0 0 0 2px var(--color-background), 0 0 0 3px var(--color-code-background);
+  box-shadow: 0 0 0 2px var(--color-background), 0 0 0 3px var(--color-quote);
   z-index: 1; /* Garante que o anel fique acima da linha vertical */
 }
 

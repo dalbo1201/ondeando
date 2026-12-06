@@ -17,12 +17,18 @@ A ideia, é claro, foi [retirada da literatura](https://pt.wikipedia.org/wiki/C%
 A tipografia é dividida entre a fonte [**Montserrat<sup>[en]</sup>**](https://github.com/JulietaUla/Montserrat "a fonte deste cantinho") que é usada nos títulos, a fonte **Lexend** que é uma fonte supostamente [com melhor leitura<sup>[en]</sup>](https://www.lexend.com/) e a [**Artifika<sup>[en]</sup>**](https://www.cyreal.org/fonts/artifika/ "fonte para citações, não sei se definitiva") usada nas citações.  
 As setas são [elementos unicode<sup>[en]</sup>](https://symbl.cc/pt/unicode-table/#arrows "as setas") e os ícones da [Font Awesome<sup>[en]</sup>](https://fontawesome.com "os ícones do site, inclusive de mídias-sociais").  
 
-Este cantinho tem como cores predominantes:
-- Tech White (cinza claro, quase branco) ([#F5F5F5<sup>[en]</sup>](https://www.color-name.com/hex/f5f5f5 "o fundo, ou o texto"));
-- Shiny Black (cinza escuro, quase preto) ([#252525<sup>[en]</sup>](https://www.color-name.com/hex/252525 "o texto, ou o fundo")) e o
-- Palace Magenta (um roxo escuro, lembrando o magenta) ([#75015C<sup>[en]</sup>](https://www.color-name.com/hex/75015c "os links, no claro"));  
-- No **modo escuro** as cores se invertem e o Palace Magenta dá lugar ao Boomerang Lilac (um rosa claro) ([#F1C6E8<sup>[en]</sup>](https://www.color-name.com/hex/f1c6e8 "os links, no escuro")).  
+<h5>As cores são:</h5>
+- Tech White (cinza claro, quase branco) é a cor de fundo ([#F5F5F5<sup>[en]</sup>](https://www.color-name.com/hex/f5f5f5 "o fundo"));
+- Shiny Black (cinza escuro, quase preto) usado nos textos ([#252525<sup>[en]</sup>](https://www.color-name.com/hex/252525 "o texto"));
+- Charisma (um roxo), para os links ([#651366<sup>[en]</sup>](https://www.color-name.com/hex/651366 "os links"));  
+- Mysterious (um roxinho claro?) para o hover dos links e firulas no site, como os balões de comentários _a la Fleabag_ ([#A71A5B<sup>[en]</sup>](https://www.color-name.com/hex/A71A5B "as firulas")) e
+- Sunburst (um amarelo), para o _modo de código_, janelas de aviso, algum informativo e seleção dos textos ([#F0C505<sup>[en]</sup>](https://www.color-name.com/hex/F0C505 "os códigos e avisos"));
 
+**Não temos um modo escuro**, sempre vira uma dificuldade pensar em cor pra dois modos e eu gosto mais do modo claro, aqui não teremos mais (já teve), por enquanto.  
+
+<blockquote class="fleabag">Sempre pode mudar, as coisas não estão escritas na pedra.</blockquote>
+
+<h5>Alguns detalhes de ícones:</h5>
 Nas páginas que encontrar o ícone <i class="fa-solid fa-camera-retro"></i> significa que a postagem está no [Fotolog](/fotolog).  
 
 Quando tiver o ícone <i class="fa-solid fa-book-open"></i> significa que estou lendo o livro participando de um _Clube do Livro_. Se o ícone estiver vermelho <i style="color: red" class="fa-solid fa-book-open"></i> significa que eu estou _atrasado_ na leitura.  
@@ -35,6 +41,7 @@ Quando tiver o ícone <i class="fa-solid fa-book-open"></i> significa que estou 
 
 O [favicon e o avatar](/assets/favicon/favicon_cartoon-180.png) dos comentários são _arte relâmpago_ do [@naldojunioartwork](https://www.instagram.com/naldojunioartwork).
 
+<h5>Especial de junho:</h5>
 Para o mês de junho tem um tema especial de [**Festa Junina**](/blog/um-tema-festivo), se ainda não o viu, marque dia 01 de junho na sua agenda e venha curtir.
 
 <h5>Sobre os links do site</h5>
