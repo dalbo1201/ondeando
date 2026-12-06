@@ -31,7 +31,7 @@ As coisas continuam corridas, depois de duas semanas em vistorias tenho que recu
 <h4 id="curiosidade">Curiosidades</h4>
 O tempo todo brincando de mexer nesse _meu espaço da internet_, um hobby para dizer que faço alguma coisa.  
 
-Estou _praticando_ espanhol no Duolingo, por ~~insistência~~ apoio de S. Tem sido divertido, estou usando o serviço no modo grátis então são poucas atividades por dia, **bati a marca de 70 dias frequentando o app**, até onde iremos com isso?
+Estou _praticando_ espanhol no Duolingo, por ~~insistência~~ apoio de S. Tem sido divertido, estou usando o serviço no modo grátis então são poucas atividades por dia, **bati a marca de 83 dias frequentando o app**, até onde iremos com isso?
 
 <h4 id="atividades">Atividades</h4>
 <h5 id="livros">Estou lendo <a href="https://www.skoob.com.br/pt/profile/dalbo1201" class="linkdata" title="meu perfil no skoob"><i class="fa-solid fa-book"></i></a>:</h5>
