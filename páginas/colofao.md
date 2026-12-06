@@ -20,9 +20,8 @@ As setas são [elementos unicode<sup>[en]</sup>](https://symbl.cc/pt/unicode-tab
 <h5>As cores são:</h5>
 - Tech White (cinza claro, quase branco) é a cor de fundo ([#F5F5F5<sup>[en]</sup>](https://www.color-name.com/hex/f5f5f5 "o fundo"));
 - Shiny Black (cinza escuro, quase preto) usado nos textos ([#252525<sup>[en]</sup>](https://www.color-name.com/hex/252525 "o texto"));
-- Charisma (um roxo), para os links ([#651366<sup>[en]</sup>](https://www.color-name.com/hex/651366 "os links"));  
-- Mysterious (um roxinho claro?) para o hover dos links e firulas no site, como os balões de comentários _a la Fleabag_ ([#A71A5B<sup>[en]</sup>](https://www.color-name.com/hex/A71A5B "as firulas")) e
-- Sunburst (um amarelo), para o _modo de código_, janelas de aviso, algum informativo e seleção dos textos ([#F0C505<sup>[en]</sup>](https://www.color-name.com/hex/F0C505 "os códigos e avisos"));
+- Mysterious (um roxinho claro?), para os links ([#A71A5B<sup>[en]</sup>](https://www.color-name.com/hex/A71A5B "os links")) e 
+- Sunburst (um amarelo) para o hover dos links e firulas no site, como os balões de comentários _a la Fleabag_ e fundo para os trechos de código ([#F0C505<sup>[en]</sup>](https://www.color-name.com/hex/F0C505 "as firulas")).
 
 **Não temos um modo escuro**, sempre vira uma dificuldade pensar em cor pra dois modos e eu gosto mais do modo claro, aqui não teremos mais (já teve), por enquanto.  
 
