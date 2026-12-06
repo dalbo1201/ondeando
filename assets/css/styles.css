@@ -6,14 +6,16 @@
 :root {
  --color-background: #F5F5F5;
  --color-text: #252525;
- --color-link: #651366;
- --color-hover: #A71A5B;
- --color-quote: #A71A5B;
- --color-code-background: #F0c505;
+ --color-link: #A71A5B;
+ --color-hover: #F0C505;
+ --color-quote: #F0C505; /* cor para barra da citação geral e fleabag */
+ --color-cite: #F0C505; /* cor para as aspas da postagem de citação */
+ --color-detail: #A71A5B; /* cor para detalhes como linha do tempo e tags */
+ --color-code-background: #F0C505;
  --color-code-text: #252525;
  --color-data: #252525;
  --color-selection: #252525;
- --color-selection-text: #F0c505;
+ --color-selection-text: #F0C505;
  --text-transparency: 0.7;
  --font-geral: 'Lexend', sans-serif; /* Fontes do texto em geral */
  --font-h1:      'Montserrat', sans-serif; /* Fonte do Título do site */
@@ -376,7 +378,7 @@ code {
 
 .tag-reg {
  display: inline-block;
- background-color: var(--color-quote);
+ background-color: var(--color-detail);
  color: var(--color-background);
  font-size: clamp(0.80rem, 1.5vw, 1rem); /* 12px */
  line-height: 1.4rem; /* ou 1.0 ou até 0.95, ajuste como preferir */
@@ -475,7 +477,7 @@ a:link, a:visited, a:active, nav a {
 
 a:hover, nav a:hover {
  cursor: pointer;
- color: var(--color-background);
+ color: var(--color-text);
  background-position: bottom;
  text-decoration: underline solid .125rem;
 }
@@ -488,22 +490,22 @@ a:hover, nav a:hover {
  box-decoration-break: clone;
  line-height: 1.1;
 /* Gradiente Vertical com sua variável de transparência */
- background-image: linear-gradient(to top, var(--color-quote) 50%, var(--color-hover) 50%);
+ background-image: linear-gradient(to top, var(--color-text) 50%, var(--color-hover) 50%);
  background-size: 100% 200%;
  background-position: top;
  transition: background-position 0.3s ease, color 0.3s ease;
- color: var(--color-background);
+ color: var(--color-text);
  text-decoration: underline solid .125rem;
 }
 
 /* --- 2 ESTADOS DE COR E HOVER para os textos em .fleabag que precisam ficar invertidos--- */
 .fleabag a:link, .fleabag a:visited, .fleabag  a:active {
- color: var(--color-background);
+ color: var(--color-text);
 }
 
 .fleabag a:hover {
  cursor: pointer;
- color: var(--color-background);
+ color: var(--color-hover);
  background-position: bottom;
  text-decoration: underline solid .125rem;
 }
@@ -764,7 +766,7 @@ blockquote:not(.fleabag) p, .tutorial blockquote {
 .fleabag {
  font-size: clamp(1rem, 1.5vw, 1.06rem);
  line-height: clamp(1.5rem, 2vw, 1.7rem);
- color: var(--color-background);
+ color: var(--color-text);
  max-width: 90%; 
  background-color: var(--color-quote);
  border-radius: 0.5rem 0.5rem 0.5rem 0;
@@ -791,7 +793,7 @@ blockquote:not(.fleabag) p, .tutorial blockquote {
  bottom: 0px;
  left: -15px; 
  border-right: 16px solid var(--color-quote);
- border-top: 10px solid;
+ border-top: 10px solid var(--color-background);
 }
 
 cite {
@@ -826,7 +828,7 @@ article.blog-article.blog-citacao blockquote p::after {
  font-family: var(--font-aspas); /* Fonte para as aspas */
  font-size: 12.5rem; /* 200px */
  font-weight: 900;
- color: var(--color-quote);
+ color: var(--color-cite);
  position: absolute;
  right: -10px;
  bottom: -140px; 
@@ -1028,7 +1030,7 @@ table.tabela-posts td {
   bottom: 0;
   left: 0.35rem;
   width: 1px;
-  background: var(--color-quote);
+  background: var(--color-detail);
 }
 
 .timeline > ul > li {
@@ -1046,7 +1048,7 @@ table.tabela-posts td {
   width: 0.7rem;
   height: 0.7rem;
   background: var(--color-background);
-  border: 1px solid var(--color-quote);
+  border: 1px solid var(--color-detail);
   border-radius: 999px;
   z-index: 2; /* Garante que fique acima da linha */
 }
@@ -1067,10 +1069,10 @@ table.tabela-posts td {
 
 /* Estilo do círculo com efeito de anel para a troca de ano (h4) */
 .timeline > ul > li:has(h4)::before {
-  background: var(--color-quote); /* Preenche o centro */
-  border-color: var(--color-quote);
+  background: var(--color-detail); /* Preenche o centro */
+  border-color: var(--color-detail);
   /* O efeito de borda dupla: uma camada da cor do fundo e outra da cor do link */
-  box-shadow: 0 0 0 2px var(--color-background), 0 0 0 3px var(--color-quote);
+  box-shadow: 0 0 0 2px var(--color-background), 0 0 0 3px var(--color-detail);
   z-index: 1; /* Garante que o anel fique acima da linha vertical */
 }
 

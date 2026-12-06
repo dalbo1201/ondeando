@@ -1,7 +1,7 @@
 ---
 layout: post
 type: notas
-title: "Os Anéis do Poder corre como Tolkien não andou
+title: "Os Anéis do Poder corre como Tolkien não andou"
 title_html: "<i>Os Anéis do Poder</i> corre como Tolkien não andou"
 date: 2026-12-07 12:00:00
 tags:

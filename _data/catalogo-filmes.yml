@@ -742,8 +742,8 @@
 - filme: Aladdin
   lancamento: '2019'
   titulo_br: Aladdin
-  diretor: John Musker, Ron Clements
-  imdb_url: https://www.imdb.com/title/tt0103639/
+  diretor: Guy Ritchie
+  imdb_url: https://www.imdb.com/pt/title/tt6139732/
   vezes_assistido: 1
   revisto: false
   datas_assistidas:
@@ -755,7 +755,7 @@
   tem_review: false
   qtd_reviews: 0
   review: null
-  poster_url: https://image.tmdb.org/t/p/w780/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg
+  poster_url: https://image.tmdb.org/t/p/original/7rfSBr4IotfKiSuBtzxiUN56ebm.jpg
   url: https://boxd.it/eSjy
 
 - filme: Aladdin
@@ -8182,7 +8182,7 @@
 
 - filme: Happy Together
   lancamento: '1997'
-  titulo_br: 喜气逼人
+  titulo_br: Felizaes Juntos
   diretor: Sherman Wong
   imdb_url: https://www.imdb.com/title/tt0280210/
   vezes_assistido: 1
