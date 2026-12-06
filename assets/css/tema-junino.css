@@ -32,13 +32,17 @@
 /* Sobrescreve as variáveis de cor e acrescenta as de fonte,
    que não existem no styles.css original. */
 :root {
-  --color-background: #ffefbd;
-  --color-text: #660800;
-  --color-link: #005175;
-  --color-hover: #005175;
-  --color-quote: #005175;
-  --color-code-background: #194d00;
-  --color-data:#194d00;
+ --color-background: #ffefbd;
+ --color-text: #660800;
+ --color-link: #005175;
+ --color-hover: #005175;
+ --color-quote: #005175;
+ --color-code-background: #194d00;
+ --color-code-text: #252525;
+ --color-data:#194d00;
+ --color-selection: #194d00;
+ --color-selection-text: #ffefbd;
+
 
   /* Fontes temáticas — variáveis novas, usadas só aqui */
   --font-geral: 'Special Elite', sans-serif; /* Fontes do texto em geral */
