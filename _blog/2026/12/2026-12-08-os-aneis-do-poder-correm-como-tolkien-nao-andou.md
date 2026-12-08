@@ -3,10 +3,9 @@ layout: post
 type: notas
 title: "Os Anéis do Poder corre como Tolkien não andou"
 title_html: "<i>Os Anéis do Poder</i> corre como Tolkien não andou"
-date: 2026-12-07 12:00:00
+date: 2026-12-08 20:15:00
 tags:
  - séries e TV
-published: false 
 ---
 A série do Prime Video, _O Senhor dos Anéis: Os Anéis do Poder_, corre mais com a história como Tolkien nunca pensou em caminhar.  
 
