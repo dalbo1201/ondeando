@@ -5,7 +5,6 @@ title: "Abandonei meu filtro de barro e sentirei falta"
 date: 2026-12-11 12:00:00
 tags:
  - casa
-published: false 
 ---
 Desde muito tempo que eu tenho filtro de barro em casa. É algo que me remete muito a minha infância, porque lembro da minha avó (por parte de mãe) ter um, quando eu era pequeno.  
 
