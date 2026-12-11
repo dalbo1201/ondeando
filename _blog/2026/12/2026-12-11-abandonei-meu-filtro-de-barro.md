@@ -2,7 +2,7 @@
 layout: post
 type: texto
 title: "Abandonei meu filtro de barro e sentirei falta"
-date: 2026-12-10 12:00:00
+date: 2026-12-11 12:00:00
 tags:
  - casa
 published: false 
