@@ -88,8 +88,9 @@
 .comment-author-badge {
   font-size: 0.72rem;
   font-weight: bold;
-  color: var(--color-link);
-  border: 1px solid color-mix(in srgb, var(--color-link), transparent 50%);
+  color: var(--color-text);
+  background: var(--color-hover);
+  border: 1px solid color-mix(in srgb, var(--color-text), transparent 50%);
   border-radius: 3px;
   padding: 0 0.35rem;
   line-height: 1.4;
