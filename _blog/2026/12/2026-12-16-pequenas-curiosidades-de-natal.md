@@ -6,7 +6,6 @@ date: 2026-12-16 12:00:00
 tags:
  - a vida, o universo e tudo mais
  - postagem coletiva
-published: false 
 ---
 Eu queria colocar pelo menos uma postagem com o tema de Natal, não que eu seja muito natalino, já tive momentos em que eu ansiava mais pelo Natal, hoje eu curto a festa quando ela chega. Possísveis histórias para outro momento.  
 
