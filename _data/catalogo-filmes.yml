@@ -23406,9 +23406,9 @@
 
 - filme: The Secret Agent
   lancamento: '2025'
-  titulo_br: 'Kingsman: Serviço Secreto'
-  diretor: Matthew Vaughn
-  imdb_url: https://www.imdb.com/title/tt2802144/
+  titulo_br: 'O Agente Secreto'
+  diretor: Kleber Mendonça Filho 
+  imdb_url: https://www.imdb.com/pt/title/tt27847051
   vezes_assistido: 1
   revisto: false
   datas_assistidas:
@@ -23422,7 +23422,7 @@
   qtd_reviews: 1
   review: |
     > São coincidências...
-  poster_url: https://image.tmdb.org/t/p/w780/wDhy1Ga9BoLwkHOI0jJISQem28v.jpg
+  poster_url: https://image.tmdb.org/t/p/original/i1CbE9hGirGAzAQ7Bc1IjUo7pPa.jpg
   url: https://boxd.it/KkUE
 
 - filme: The Secret Life of Pets
