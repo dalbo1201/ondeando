@@ -2,7 +2,7 @@
 layout: post
 type: texto
 title: "Pequenas curiosidades de Natal"
-date: 2026-12-15 12:00:00
+date: 2026-12-16 12:00:00
 tags:
  - a vida, o universo e tudo mais
  - postagem coletiva
