@@ -71,7 +71,7 @@ Veja <a href="/assistindo">o que estou assistindo</a>
                 <div class="filme-poster">
 
                   <img
-                    src="{{ item.poster_url }}"
+                    src="{{ item.url_poster }}"
                     alt="Pôster de {{ item.titulo_pt }}"
                     loading="lazy"
                   >
@@ -114,20 +114,20 @@ Veja <a href="/assistindo">o que estou assistindo</a>
 
                     {% endif %}
 
-                    {% if item.imdb_url and item.imdb_url != "" %}
+                    {% if item.url_imdb and item.url_imdb != "" %}
                       <a
                         class="filme-imdb"
-                        href="{{ item.imdb_url }}"
+                        href="{{ item.url_imdb }}"
                         title="Ver {{ item.titulo_br }} no IMDb"
                       >
                         IMDb
                       </a>
                     {% endif %}
 
-                    {% if item.url and item.url != "" %}
+                    {% if item.url_ltbxd and item.url_ltbxd != "" %}
                       <a
                         class="filme-imdb"
-                        href="{{ item.url }}"
+                        href="{{ item.url_ltbxd }}"
                         title="Ver {{ item.titulo_br }} no Letterboxd"
                       >
                         Letterboxd
